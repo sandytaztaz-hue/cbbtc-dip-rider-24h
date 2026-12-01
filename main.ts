@@ -21,7 +21,7 @@ const DIP_BPS = 100; // buy when close <= trailing high * (1 - 1%)
 const LOTS = 8; // lots of $125 build the $1,000 position
 const LOT_USDC = 125_000_000n; // $125 in quote units (USDC, 6 decimals)
 const ARM_BPS = 40; // trail arms once up 0.4% over average entry
-const TRAIL_BPS = 120; // exit when close falls 1.2% under the peak since entry
+const TRAIL_BPS = 40; // exit when close falls 0.4% under the peak since entry
 const STOP_BPS = 150; // hard stop: exit 1.5% under average entry
 const NO_BUY_LAST_BARS = 60; // no new buys in the final 60 bars
 const WINDOW_BARS = 1440; // the race window is 1,440 one-minute bars
